@@ -1,8 +1,6 @@
 # Current Projects
-<details>
-  ## Computational Reproducibility
-  * Design Doc 
-  * Other Doc
-     * With some
-     * Sub bullets
-</details>
+<Computational Reproducibility>
+  ## Design Document
+  ## Meeting Notes
+  ## Decisions and Scoping
+</Computational Reproducibility>

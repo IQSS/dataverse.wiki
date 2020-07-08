@@ -1,3 +1,6 @@
+Current Projects
+ * [[Computational Reproducibility|Computational Reproducibility]]
+
 # Current Projects
 <Computational Reproducibility>
 * Design Document

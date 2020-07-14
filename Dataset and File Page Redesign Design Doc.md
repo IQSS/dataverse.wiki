@@ -6,27 +6,33 @@ It is a working doc for inputs, and for reference throughout the project. At the
 
 ## Problem Statement
 
-*a brief paragraph statement of the problem from the user perspective.*
+The current dataset and file pages are not scalable to support near term future workflows for TRSAs, Differentially Private Data, and Sensitive Data. Additionally, the dataset and file pages should be revisited to provide a better user experience, as the current pages are a result of years of adding new buttons and bolting on functionality. This refresh is to both set us up for future success through easier scaling, and to address some accumulated cruft of design decisions over the past several years.
 
 ## Primary Objective
 
-*provide a succinct, 1-sentence objective for this project. The objective should be qualitative and aspirational, time-bound, and executable by the team independently, e.g. "Create a stable experience within 3 months that provides enough functionality for users to want to use it.*
+Finish the outstanding items for the dataset redesign in 3 months.
 
 ## Key Results
 
-*list no more than 3 key metrics we will measure to show success, and the expected change, e.g. "3000 data explorations on Dataverse.harvard.edu in one month of release" or something similar.*
+- Support of Records in TRSAs on File Page and Dataset Page
+- Support of Differentially Private Records on File Page and Dataset Page
+- Support of Previews higher up on the File Page
 
 ## Considerations
 
-*This section is for context, opportunity and constraints. Think requirements with context.*
+We've done a good job delivering the dataset and file redesign incrementally, but it's time to finish. This represents an opportunity to implement a much better user experience and put the Dataset and File pages on much better footing for years to come.
 
 ### Why now
 
-*Briefly describe why this is a priority. Feel free to add supporting links.*
+We have several workflows (TRSA, Sensitive Data) that rely on this, so we need to finish this up before moving on those projects. Also, there's a lot of momentum behind previewers and it'll be good to get those higher on the page to encourage further development.
 
 ### Context & Current Situation
 
-*Include the current flow (ours or a competitor’s – whatever is relevant) with images and description if applicable.*
+The [Mockups](https://www.sketch.com/s/6734aea3-8d97-47ef-896e-1d834ee2a3c4/a/4KZgLZ) give a good idea of what's desired. There needs to be some discussion around the remaining individual items:
+
+- [Preview Button and Display](https://github.com/IQSS/dataverse/issues/6919)
+- [Kebabing](https://github.com/IQSS/dataverse/issues/6605)
+- [Filter/Search/Facet Reorg](https://github.com/IQSS/dataverse/issues/6065),(https://github.com/IQSS/dataverse/issues/4122)
 
 ### Implications
 
